@@ -1,20 +1,30 @@
-
+# ==========================================
 # Python
+# ==========================================
 .venv/
 venv/
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# ==========================================
 # Environment variables and secrets
+# ==========================================
 .env
 .env.*
 !.env.example
 
+# ==========================================
 # Jupyter
+# ==========================================
 .ipynb_checkpoints/
 
+# ==========================================
 # Data
+# ==========================================
 data/raw/*
 !data/raw/.gitkeep
 
@@ -24,11 +34,19 @@ data/processed/*
 data/splits/*
 !data/splits/.gitkeep
 
+# ==========================================
 # Trained models and checkpoints
+# ==========================================
 models/*
 !models/.gitkeep
 
+checkpoint-*/
+runs/
+output/
+
+# ==========================================
 # Results
+# ==========================================
 results/metrics/*
 !results/metrics/.gitkeep
 
@@ -38,16 +56,24 @@ results/graphs/*
 results/predictions/*
 !results/predictions/.gitkeep
 
+# ==========================================
 # Caches
+# ==========================================
 .cache/
 cache/
 huggingface_cache/
+.huggingface/
 wandb/
+**/.cache/
 
+# ==========================================
 # Logs
+# ==========================================
 *.log
 
+# ==========================================
 # OS and IDE
+# ==========================================
 .DS_Store
 Thumbs.db
 .vscode/

@@ -7,7 +7,7 @@ lora_config = LoraConfig(
 
     r=16,
     lora_alpha=16,
-    lora_dropout=0.05,
+    lora_dropout=0.1,
 
     target_modules=[
         "q_proj",
