@@ -1,0 +1,53 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+data/splits/*
+!data/splits/.gitkeep
+
+# Trained models and checkpoints
+models/*
+!models/.gitkeep
+
+# Results
+results/metrics/*
+!results/metrics/.gitkeep
+
+results/graphs/*
+!results/graphs/.gitkeep
+
+results/predictions/*
+!results/predictions/.gitkeep
+
+# Caches
+.cache/
+cache/
+huggingface_cache/
+wandb/
+
+# Logs
+*.log
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
